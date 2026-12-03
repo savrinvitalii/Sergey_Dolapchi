@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Столярная мастерская Сергея Долапчи — мебель и изделия из дерева на заказ</title>
+  <meta name="description" content="Портфолио столярной мастерской Сергея Долапчи: столы, стулья, кухни, кровати, беседки и другие изделия из массива дерева на заказ.">
+  <meta name="theme-color" content="#2b1d14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Столярная мастерская Сергея Долапчи">
+  <meta property="og:description" content="Мебель и изделия из массива дерева на заказ. Портфолио работ.">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Столярная мастерская Сергея Долапчи">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><use href="favicon.svg#i"/></svg>
+      <span>Сергей Долапчи</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#portfolio">Портфолио</a>
+      <a href="#about">О мастерской</a>
+      <a href="#contacts" id="nav-contacts" hidden>Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Столярная мастерская</p>
+        <h1>Мебель и&nbsp;изделия из&nbsp;дерева<br>на&nbsp;заказ</h1>
+        <p class="lead">Столы, стулья, кухни, кровати и&nbsp;уличные постройки — делаем из&nbsp;массива, с&nbsp;вниманием к&nbsp;соединениям и&nbsp;отделке.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#portfolio">Смотреть работы</a>
+          <a class="btn btn-ghost" href="#contacts" id="hero-contacts" hidden>Связаться</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero.jpg" alt="Столярная мастерская Сергея Долапчи: дубовый табурет и кресло Адирондак" width="1536" height="1024" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="section-head">
+        <h2>Портфолио</h2>
+        <p class="muted"><span id="shown">20</span> из 20 работ</p>
+      </div>
+      <div class="filters" role="group" aria-label="Фильтр по категориям">
+        <button class="chip is-active" data-filter="all" type="button">Все работы</button>
+        <button class="chip" data-filter="seat" type="button">Столы и стулья</button>
+        <button class="chip" data-filter="kitchen" type="button">Кухни</button>
+        <button class="chip" data-filter="home" type="button">Для дома</button>
+        <button class="chip" data-filter="bed" type="button">Кровати</button>
+        <button class="chip" data-filter="garden" type="button">Двор и сад</button>
+      </div>
+      <div class="grid" id="grid">
+        <figure class="card" data-cat="seat" data-title="Высокий табурет и кресло Адирондак" data-desc="Табурет и садовое кресло в классической форме Адирондак" tabindex="0" role="button" aria-label="Открыть: Высокий табурет и кресло Адирондак">
+          <img src="images/taburet-kreslo-adirondak.jpg" alt="Высокий табурет и кресло Адирондак — Табурет и садовое кресло в классической форме Адирондак" width="1400" height="933" loading="lazy" decoding="async">
+          <figcaption><span>Высокий табурет и кресло Адирондак</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="seat" data-title="Табурет и кресло" data-desc="Пара изделий из массива: барный табурет и кресло с реечной спинкой" tabindex="0" role="button" aria-label="Открыть: Табурет и кресло">
+          <img src="images/taburet-kreslo.jpg" alt="Табурет и кресло — Пара изделий из массива: барный табурет и кресло с реечной спинкой" width="1400" height="933" loading="lazy" decoding="async">
+          <figcaption><span>Табурет и кресло</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="seat" data-title="Круглый обеденный стол" data-desc="Столешница из массива на прочных ножках с крестовой стяжкой" tabindex="0" role="button" aria-label="Открыть: Круглый обеденный стол">
+          <img src="images/stol-kruglyj.jpg" alt="Круглый обеденный стол — Столешница из массива на прочных ножках с крестовой стяжкой" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Круглый обеденный стол</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="seat" data-title="Стол на опорах-«лыжах»" data-desc="Устойчивое основание из массива и столешница с мягкой фаской" tabindex="0" role="button" aria-label="Открыть: Стол на опорах-«лыжах»">
+          <img src="images/stol-na-lyzhah.jpg" alt="Стол на опорах-«лыжах» — Устойчивое основание из массива и столешница с мягкой фаской" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Стол на опорах-«лыжах»</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="seat" data-title="Овальный стол" data-desc="Овальная столешница и резные фигурные опоры" tabindex="0" role="button" aria-label="Открыть: Овальный стол">
+          <img src="images/stol-ovalnyj.jpg" alt="Овальный стол — Овальная столешница и резные фигурные опоры" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Овальный стол</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="seat" data-title="Стул с фигурной спинкой" data-desc="Цельная фигурная спинка и конические ножки" tabindex="0" role="button" aria-label="Открыть: Стул с фигурной спинкой">
+          <img src="images/stul-figurnyj.jpg" alt="Стул с фигурной спинкой — Цельная фигурная спинка и конические ножки" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Стул с фигурной спинкой</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="seat" data-title="Комплект стульев" data-desc="Серия одинаковых стульев для обеденной группы" tabindex="0" role="button" aria-label="Открыть: Комплект стульев">
+          <img src="images/stulya-komplekt.jpg" alt="Комплект стульев — Серия одинаковых стульев для обеденной группы" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Комплект стульев</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="seat" data-title="Табурет" data-desc="Классический табурет с перемычками для жёсткости" tabindex="0" role="button" aria-label="Открыть: Табурет">
+          <img src="images/taburet.jpg" alt="Табурет — Классический табурет с перемычками для жёсткости" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Табурет</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="kitchen" data-title="Кухня: нижние шкафы" data-desc="Фасады с филёнкой и открытые полки рядом с окном" tabindex="0" role="button" aria-label="Открыть: Кухня: нижние шкафы">
+          <img src="images/kuhnya-nizhnie-shkafy.jpg" alt="Кухня: нижние шкафы — Фасады с филёнкой и открытые полки рядом с окном" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Кухня: нижние шкафы</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="kitchen" data-title="Угловая кухня" data-desc="Шкафы из массива и открытые полки для посуды" tabindex="0" role="button" aria-label="Открыть: Угловая кухня">
+          <img src="images/kuhnya-uglovaya.jpg" alt="Угловая кухня — Шкафы из массива и открытые полки для посуды" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Угловая кухня</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="kitchen" data-title="Кухня из массива" data-desc="Угловая кухонная зона: столешница, шкафы и полки" tabindex="0" role="button" aria-label="Открыть: Кухня из массива">
+          <img src="images/kuhnya-obshij-vid.jpg" alt="Кухня из массива — Угловая кухонная зона: столешница, шкафы и полки" width="1365" height="768" loading="lazy" decoding="async">
+          <figcaption><span>Кухня из массива</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="home" data-title="Тумба с ящиками" data-desc="Выдвижные ящики на направляющих, корпус из массива" tabindex="0" role="button" aria-label="Открыть: Тумба с ящиками">
+          <img src="images/tumba.jpg" alt="Тумба с ящиками — Выдвижные ящики на направляющих, корпус из массива" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Тумба с ящиками</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="home" data-title="Филёнчатая дверь" data-desc="Дверное полотно с филёнкой, выполненное из массива" tabindex="0" role="button" aria-label="Открыть: Филёнчатая дверь">
+          <img src="images/dver-filenchataya.jpg" alt="Филёнчатая дверь — Дверное полотно с филёнкой, выполненное из массива" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Филёнчатая дверь</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="home" data-title="Деревянный пресс" data-desc="Винтовой пресс из тёмного дерева на деревянном основании" tabindex="0" role="button" aria-label="Открыть: Деревянный пресс">
+          <img src="images/press.jpg" alt="Деревянный пресс — Винтовой пресс из тёмного дерева на деревянном основании" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Деревянный пресс</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="bed" data-title="Кровать из массива" data-desc="Двуспальная кровать с невысоким изголовьем" tabindex="0" role="button" aria-label="Открыть: Кровать из массива">
+          <img src="images/krovat.jpg" alt="Кровать из массива — Двуспальная кровать с невысоким изголовьем" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Кровать из массива</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="bed" data-title="Каркас кровати" data-desc="Силовой каркас из бруса перед установкой основания" tabindex="0" role="button" aria-label="Открыть: Каркас кровати">
+          <img src="images/krovat-karkas.jpg" alt="Каркас кровати — Силовой каркас из бруса перед установкой основания" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Каркас кровати</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="bed" data-title="Кровать с бортиком" data-desc="Односпальная кровать с реечными боковинами" tabindex="0" role="button" aria-label="Открыть: Кровать с бортиком">
+          <img src="images/krovat-odnospalnaya.jpg" alt="Кровать с бортиком — Односпальная кровать с реечными боковинами" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Кровать с бортиком</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="garden" data-title="Шезлонг" data-desc="Лежак из реек для террасы и бассейна" tabindex="0" role="button" aria-label="Открыть: Шезлонг">
+          <img src="images/shezlong.jpg" alt="Шезлонг — Лежак из реек для террасы и бассейна" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Шезлонг</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="garden" data-title="Беседка с мангалом" data-desc="Деревянная беседка с зоной барбекю" tabindex="0" role="button" aria-label="Открыть: Беседка с мангалом">
+          <img src="images/besedka.jpg" alt="Беседка с мангалом — Деревянная беседка с зоной барбекю" width="896" height="1200" loading="lazy" decoding="async">
+          <figcaption><span>Беседка с мангалом</span></figcaption>
+        </figure>
+        <figure class="card" data-cat="garden" data-title="Забор и ворота" data-desc="Горизонтальные рейки, калитка и ворота" tabindex="0" role="button" aria-label="Открыть: Забор и ворота">
+          <img src="images/zabor-vorota.jpg" alt="Забор и ворота — Горизонтальные рейки, калитка и ворота" width="1365" height="768" loading="lazy" decoding="async">
+          <figcaption><span>Забор и ворота</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="about-inner">
+        <h2>О мастерской</h2>
+        <p>Столярная мастерская Сергея Долапчи делает мебель и изделия из дерева по индивидуальным размерам: от стула и обеденного стола до кухни, кровати и беседки во дворе.</p>
+        <ul class="features">
+          <li><strong>Массив дерева</strong><span>Натуральный материал, который служит десятилетиями.</span></li>
+          <li><strong>Под ваш размер</strong><span>Изделие подгоняется под помещение и задачи.</span></li>
+          <li><strong>Ручная работа</strong><span>Аккуратные соединения и отделка, которую приятно трогать.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section contacts" id="contacts" hidden>
+      <h2>Контакты</h2>
+      <p class="muted">Расскажите, что хотите сделать — обсудим размеры, материал и сроки.</p>
+      <div class="contact-list" id="contact-list"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Столярная мастерская Сергея Долапчи</span>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+    <button class="lb-btn lb-close" type="button" aria-label="Закрыть">×</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Предыдущее">‹</button>
+    <figure class="lb-figure">
+      <img id="lb-img" alt="">
+      <figcaption><strong id="lb-title"></strong><span id="lb-desc"></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" aria-label="Следующее">›</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
